@@ -179,10 +179,10 @@ onBeforeUnmount(() => {
         <!-- Footer -->
         <footer class="py-12 bg-[#020617] border-t border-[#334155] text-center">
           <p class="font-mono text-[#c084fc] text-lg font-bold mb-2">
-            <span class="text-[#a78bfa]">&lt;</span>Eden<span class="text-[#a78bfa]">/&gt;</span>
+            <span class="text-[#a78bfa]">&lt;</span>Carry<span class="text-[#a78bfa]">/&gt;</span>
           </p>
           <p class="text-[#94a3b8] text-sm font-mono">
-            &copy; {{ new Date().getFullYear() }} 羅仕林 Eden Lo · AI Application Engineer
+            &copy; {{ new Date().getFullYear() }} 羅仕林 Carry Lo · AI Application Engineer
           </p>
           <p class="text-[#334155] text-xs mt-2 font-mono">Built with Vue 3 + CSS Scroll Snap + Tailwind CSS</p>
         </footer>

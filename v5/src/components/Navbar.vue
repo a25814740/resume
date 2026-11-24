@@ -74,7 +74,7 @@ function scrollTo(href) {
       <!-- Brand -->
       <a href="#home" class="font-mono text-xl font-bold" @click.prevent="scrollTo('#home')">
         <span class="text-[#a78bfa]">&lt;</span>
-        <span class="gradient-text">Eden</span>
+        <span class="gradient-text">Carry</span>
         <span class="text-[#c084fc]">/</span>
         <span class="text-[#a78bfa]">&gt;</span>
       </a>

@@ -26,7 +26,7 @@ const teamMembers: TeamMember[] = [
     duties: ['架構覆核', '前端與工程實作', '程式碼審查與驗證建議']
   },
   {
-    id: 'eden', name: 'Eden 仕林', role: '團隊主理人', provider: '決策者', reasoning: '依專案需求判斷', image: '/images/ai-team/eden.webp', alt: 'Eden 仕林雙手交叉站立的人像', isBoss: true,
+    id: 'eden', name: 'Carry 仕林', role: '團隊主理人', provider: '決策者', reasoning: '依專案需求判斷', image: '/images/ai-team/eden.webp', alt: 'Carry 仕林雙手交叉站立的人像', isBoss: true,
     bio: '負責確認需求、選擇方向與最後驗收。AI 可以加快整理與實作，但作品該長成什麼樣子，還是由我一起把關。',
     duties: ['確認需求與優先順序', '整合 AI 產出並做取捨', '視覺、內容與成果驗收']
   },

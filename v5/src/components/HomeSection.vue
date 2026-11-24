@@ -2,7 +2,7 @@
 import { onMounted, ref } from 'vue'
 
 const displayed = ref('')
-const fullName = 'Eden 仕林'
+const fullName = 'Carry 仕林'
 let typed = false
 
 const particles = ['{', '}', '[', ']', '(', ')', '<', '>', '/', '*', '=', '+', ';', ':', '$', '#']
@@ -91,7 +91,7 @@ onMounted(() => {
 
         <!-- Profile Circle -->
         <div class="home-avatar relative w-80 h-80 rounded-full border-4 border-[#c084fc] glow-primary overflow-hidden bg-[#1e293b] flex items-center justify-center z-10">
-          <img src="/images/eden-profile.jpg" alt="羅仕林 Eden" class="w-full h-full object-cover object-[center_25%]" />
+          <img src="/images/eden-profile.jpg" alt="羅仕林 Carry" class="w-full h-full object-cover object-[center_25%]" />
           <!-- code icon overlay -->
           <div class="absolute inset-0 flex items-center justify-center">
             <span class="font-mono text-8xl font-bold text-[#c084fc] opacity-20 select-none">&lt;/&gt;</span>
