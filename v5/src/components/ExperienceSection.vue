@@ -1,8 +1,14 @@
 <script setup>
 import { onBeforeUnmount, onMounted, ref } from 'vue'
 
-// 工作經歷依履歷 PDF 的任職日期與內容整理，最新經歷排在前面。
+// 工作經歷依時間由新到舊排列，包含個人專案與自主研發。
 const experiences = [
+  {
+    period: '2023/09 ~ 現在', role: 'AI 協作開發／Vibe Coding', company: '個人專案與自主研發',
+    isCurrent: true, color: '#c084fc',
+    desc: '運用 AI 協作規劃、開發與驗證網頁應用，從前端介面延伸至全端 SaaS、第三方服務串接與自動化工作流程。',
+    achievements: ['開發直播導購與社群訊息營運相關 SaaS 專案，整理商品、互動、通知與付款等流程。', '建立 AI 輔助內容產製與社群營運工具，探索 Threads、Instagram 等平台的應用情境。']
+  },
   {
     period: '2022/07 ~ 2023/09', role: '前端工程師', company: '美星健康科技有限公司',
     isCurrent: false, color: '#67e8f9',
